@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1e1e"/>
+      <stop offset="100%" stop-color="#2c241b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sbg)"/>
+  <!-- Arcade Frame -->
+  <rect x="64" y="38" width="512" height="284" rx="16" fill="#141416" stroke="#b4690e" stroke-width="2" stroke-opacity="0.65"/>
+  <!-- Top HUD -->
+  <text x="90" y="70" font-family="monospace" font-size="14" font-weight="700" fill="#f0ab55">CLASSIC SNAKE · C++</text>
+  <text x="548" y="70" text-anchor="end" font-family="monospace" font-size="14" font-weight="700" fill="#d4d4d4">SCORE: 140</text>
+  <line x1="84" y1="84" x2="556" y2="84" stroke="#3c3c3c" stroke-width="1.5"/>
+  <!-- Subtle Grid Dots -->
+  <g fill="#2d2d30">
+    <circle cx="120" cy="120" r="2"/><circle cx="180" cy="120" r="2"/><circle cx="240" cy="120" r="2"/><circle cx="300" cy="120" r="2"/><circle cx="360" cy="120" r="2"/><circle cx="420" cy="120" r="2"/><circle cx="480" cy="120" r="2"/><circle cx="520" cy="120" r="2"/>
+    <circle cx="120" cy="180" r="2"/><circle cx="180" cy="180" r="2"/><circle cx="240" cy="180" r="2"/><circle cx="300" cy="180" r="2"/><circle cx="360" cy="180" r="2"/><circle cx="420" cy="180" r="2"/><circle cx="480" cy="180" r="2"/><circle cx="520" cy="180" r="2"/>
+    <circle cx="120" cy="240" r="2"/><circle cx="180" cy="240" r="2"/><circle cx="240" cy="240" r="2"/><circle cx="300" cy="240" r="2"/><circle cx="360" cy="240" r="2"/><circle cx="420" cy="240" r="2"/><circle cx="480" cy="240" r="2"/><circle cx="520" cy="240" r="2"/>
+  </g>
+  <!-- Snake Body -->
+  <rect x="160" y="216" width="26" height="26" rx="6" fill="#b4690e" opacity="0.65"/>
+  <rect x="190" y="216" width="26" height="26" rx="6" fill="#b4690e" opacity="0.78"/>
+  <rect x="220" y="216" width="26" height="26" rx="6" fill="#d98a2b"/>
+  <rect x="250" y="216" width="26" height="26" rx="6" fill="#d98a2b"/>
+  <rect x="250" y="186" width="26" height="26" rx="6" fill="#e59a3c"/>
+  <rect x="250" y="156" width="26" height="26" rx="6" fill="#e59a3c"/>
+  <rect x="280" y="156" width="26" height="26" rx="6" fill="#f0ab55"/>
+  <rect x="310" y="156" width="26" height="26" rx="6" fill="#f0ab55"/>
+  <!-- Snake Head -->
+  <rect x="340" y="156" width="26" height="26" rx="7" fill="#ffd28a"/>
+  <circle cx="358" cy="164" r="2.5" fill="#141416"/>
+  <circle cx="358" cy="174" r="2.5" fill="#141416"/>
+  <!-- Food -->
+  <circle cx="456" cy="169" r="11" fill="#d8657f"/>
+  <circle cx="456" cy="169" r="18" fill="#d8657f" opacity="0.2"/>
+  <!-- Bottom hint -->
+  <text x="320" y="298" text-anchor="middle" font-family="monospace" font-size="11" fill="#898593">INTERACTIVE WEB DEMO INCLUDED · ARROW KEYS / TOUCH</text>
+</svg>

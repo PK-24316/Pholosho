@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="{{ profile.accent_color or 'violet' }}">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — {{ profile.business_tag or 'PK-24/06' }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <main class="error-page">
+    <div class="error-card">
+      <a href="/" class="brand" style="margin-bottom: 1.5rem;">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">{{ profile.business_tag or 'PK-24/06' }}</span>
+      </a>
+      <div class="error-code">404</div>
+      <h1>Page not found</h1>
+      <p class="muted">
+        The route you tried to visit doesn't exist on {{ profile.name }}'s portfolio.
+      </p>
+      <div class="error-actions">
+        <a href="/" class="btn btn-primary">← Back to Portfolio</a>
+        <a href="/#contact" class="btn btn-secondary">Contact {{ profile.business_tag or 'PK-24/06' }}</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    const savedTheme = localStorage.getItem("portfolio-theme") || "light";
+    const savedAccent = localStorage.getItem("portfolio-accent") || "{{ profile.accent_color or 'violet' }}";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+    document.documentElement.setAttribute("data-accent", savedAccent);
+  </script>
+</body>
+</html>

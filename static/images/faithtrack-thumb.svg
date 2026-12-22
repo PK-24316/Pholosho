@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#30263e"/>
+      <stop offset="100%" stop-color="#5d467b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="560" cy="60" r="140" fill="#a58bce" opacity="0.18"/>
+  <circle cx="80" cy="320" r="120" fill="#f0ebf6" opacity="0.08"/>
+  <!-- Mini App Window -->
+  <rect x="52" y="44" width="536" height="272" rx="16" fill="#f7f6f8" opacity="0.97"/>
+  <!-- Sidebar -->
+  <rect x="52" y="44" width="128" height="272" rx="16" fill="#ffffff"/>
+  <rect x="164" y="44" width="16" height="272" fill="#ffffff"/>
+  <line x1="180" y1="44" x2="180" y2="316" stroke="#ece9ef" stroke-width="2"/>
+  <rect x="72" y="68" width="24" height="24" rx="7" fill="#f0ebf6"/>
+  <text x="84" y="85" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#8063a8">F</text>
+  <text x="104" y="85" font-family="sans-serif" font-size="13" font-weight="700" fill="#292633">FaithTrack</text>
+  <rect x="72" y="112" width="88" height="10" rx="5" fill="#f0ebf6"/>
+  <rect x="72" y="134" width="70" height="8" rx="4" fill="#ece9ef"/>
+  <rect x="72" y="154" width="78" height="8" rx="4" fill="#ece9ef"/>
+  <rect x="72" y="174" width="64" height="8" rx="4" fill="#ece9ef"/>
+  <!-- Main Dashboard Banner -->
+  <rect x="202" y="68" width="364" height="62" rx="12" fill="#30263e"/>
+  <text x="220" y="96" font-family="Georgia, serif" font-size="15" font-weight="600" fill="#ffffff">Personal Spiritual Growth</text>
+  <text x="220" y="115" font-family="sans-serif" font-size="10" fill="#c4b6d2">PRAYER · BIBLE · FINANCE · TARGETS · ANALYTICS</text>
+  <!-- 3 Stat Cards -->
+  <rect x="202" y="146" width="112" height="72" rx="10" fill="#ffffff" stroke="#ece9ef" stroke-width="1.5"/>
+  <rect x="328" y="146" width="112" height="72" rx="10" fill="#ffffff" stroke="#ece9ef" stroke-width="1.5"/>
+  <rect x="454" y="146" width="112" height="72" rx="10" fill="#ffffff" stroke="#ece9ef" stroke-width="1.5"/>
+  <text x="216" y="175" font-family="sans-serif" font-size="18" font-weight="700" fill="#292633">42h</text>
+  <text x="216" y="196" font-family="sans-serif" font-size="10" fill="#898593">Prayer Logged</text>
+  <text x="342" y="175" font-family="sans-serif" font-size="18" font-weight="700" fill="#8063a8">86%</text>
+  <text x="342" y="196" font-family="sans-serif" font-size="10" fill="#898593">Monthly Target</text>
+  <text x="468" y="175" font-family="sans-serif" font-size="18" font-weight="700" fill="#292633">118</text>
+  <text x="468" y="196" font-family="sans-serif" font-size="10" fill="#898593">Chapters Read</text>
+  <!-- Chart bars -->
+  <rect x="202" y="232" width="364" height="64" rx="10" fill="#ffffff" stroke="#ece9ef" stroke-width="1.5"/>
+  <rect x="224" y="264" width="22" height="20" rx="4" fill="#d8c8ec"/>
+  <rect x="260" y="254" width="22" height="30" rx="4" fill="#b9a1e6"/>
+  <rect x="296" y="246" width="22" height="38" rx="4" fill="#8063a8"/>
+  <rect x="332" y="258" width="22" height="26" rx="4" fill="#a58bce"/>
+  <rect x="368" y="242" width="22" height="42" rx="4" fill="#8063a8"/>
+  <rect x="404" y="250" width="22" height="34" rx="4" fill="#a58bce"/>
+  <rect x="440" y="244" width="22" height="40" rx="4" fill="#8063a8"/>
+  <rect x="476" y="256" width="22" height="28" rx="4" fill="#b9a1e6"/>
+  <rect x="512" y="240" width="22" height="44" rx="4" fill="#6e528f"/>
+</svg>
