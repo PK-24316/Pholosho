@@ -230,8 +230,12 @@
               ? `<button type="button" class="btn btn-primary btn-xs play-snake-trigger">Play Demo ▶</button>`
               : "";
 
-        const repoAnchor = p.repo_url
-          ? `<a href="${escapeHtml(p.repo_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">Code ↗</a>`
+        const repoUrl = isSnake
+          ? (p.repo_url || "https://github.com/PK-24316/Classic-Snake-Game")
+          : p.repo_url;
+
+        const repoAnchor = repoUrl
+          ? `<a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">Code ↗</a>`
           : "";
 
         return `
@@ -306,8 +310,12 @@
     const isSnake = (project.slug || "").includes("snake");
     modalPlaySnakeBtn?.classList.toggle("hidden", !isSnake);
 
-    if (project.repo_url) {
-      modalRepoLink.href = project.repo_url;
+    const modalRepoUrl = isSnake
+      ? (project.repo_url || "https://github.com/PK-24316/Classic-Snake-Game")
+      : project.repo_url;
+
+    if (modalRepoUrl) {
+      modalRepoLink.href = modalRepoUrl;
       modalRepoLink.classList.remove("hidden");
     } else {
       modalRepoLink.classList.add("hidden");
@@ -1058,11 +1066,11 @@
   window.addEventListener("resize", updateScrollProgress, { passive: true });
 
   // -------------------------------------------------------------------------
-  // Services "Inquire →" Pre-fill
+  // Services "Enquire →" Pre-fill
   // -------------------------------------------------------------------------
   document.querySelectorAll(".service-inquire-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
-      const subject = btn.dataset.prefillSubject || "Project Inquiry";
+      const subject = btn.dataset.prefillSubject || "Project Enquiry";
       const subjectInput = document.getElementById("contact-subject");
       const nameInput = document.getElementById("contact-name");
       if (subjectInput) subjectInput.value = subject;
