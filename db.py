@@ -304,7 +304,7 @@ def init_db() -> None:
                 ),
             )
 
-        # Seed projects if empty
+        # Seed or sync built-in projects so updated repo/live URLs always take effect
         project_count = conn.execute("SELECT COUNT(*) FROM projects").fetchone()[0]
         if project_count == 0:
             for item in SEED_PROJECTS:
@@ -330,6 +330,22 @@ def init_db() -> None:
                         item["accent_color"],
                         item["featured"],
                         item["year"],
+                    ),
+                )
+        else:
+            for item in SEED_PROJECTS:
+                conn.execute(
+                    """
+                    UPDATE projects
+                    SET live_url = ?, repo_url = ?, thumbnail = ?, highlights = ?
+                    WHERE slug = ?
+                    """,
+                    (
+                        item["live_url"],
+                        item["repo_url"],
+                        item.get("thumbnail", ""),
+                        json.dumps(item["highlights"]),
+                        item["slug"],
                     ),
                 )
 
