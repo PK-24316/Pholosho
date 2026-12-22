@@ -1399,7 +1399,7 @@
       skills:
         "Backend: Python 3, Flask, REST APIs, SQLite/PostgreSQL, C++\nFrontend: JavaScript (ES6+), HTML5 Canvas, Responsive CSS, PWA\nTooling: Git, GitHub, Firebase, Vercel, Gunicorn",
       projects:
-        "1. FaithTrack (Web App) — https://faith-track.vercel.app\n2. Classic Snake Game (C++ Game) — Type 'snake' for web demo\n3. CodeCampus (Web App) — Currently under construction",
+        "1. FaithTrack (Web App) — https://faith-track.vercel.app\n2. Classic Snake Game (C++17) — https://github.com/PK-24316/Classic-Snake-Game (type 'snake' for web demo)\n3. CodeCampus (Web App) — Currently under construction",
       contact:
         "Email: pholosho.k24@icloud.com\nGitHub: https://github.com/pk-24316\nLinkedIn: https://linkedin.com/in/Pholosho\nInstagram: https://instagram.com/thepk.dude",
     };
