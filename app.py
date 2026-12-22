@@ -281,13 +281,15 @@ def api_list_projects():
             or any(search in t.lower() for t in p["tech_stack"])
         ]
 
-    return jsonify(
+    resp = jsonify(
         {
             "projects": filtered,
             "categories": categories,
             "total": len(all_projects),
         }
     )
+    resp.headers["Cache-Control"] = "no-store"
+    return resp
 
 
 @app.route("/api/projects/<int:project_id>", methods=["GET"])

@@ -231,7 +231,7 @@
               : "";
 
         const repoAnchor = p.repo_url
-          ? `<a href="${escapeHtml(p.repo_url)}" target="_blank" rel="noopener noreferrer">Code ↗</a>`
+          ? `<a href="${escapeHtml(p.repo_url)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">Code ↗</a>`
           : "";
 
         return `
